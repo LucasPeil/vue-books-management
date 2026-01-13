@@ -1,0 +1,5 @@
+@import "tailwindcss";
+@import 'primeicons/primeicons.css';
+@theme {
+  --font-poppins: Poppins, sans-serif;
+}
